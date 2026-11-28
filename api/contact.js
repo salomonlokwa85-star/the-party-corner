@@ -1,7 +1,9 @@
 // Formulier The Party Corner -> e-mail via Resend
 // Vereist environment variable RESEND_API_KEY in Vercel.
 
-const TO = "gladys.commuagency@gmail.com";
+// Standaardontvanger. Zet in Vercel een env var CONTACT_TO om tijdelijk
+// naar een ander adres te sturen (bijvoorbeeld om te testen).
+const TO = process.env.CONTACT_TO || "gladys.commuagency@gmail.com";
 const FROM = "The Party Corner <noreply@thepartycorner.be>";
 
 function esc(value) {
